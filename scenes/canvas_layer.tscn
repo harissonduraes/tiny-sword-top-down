@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://b0fwbqsog6ncc"]
+
+[ext_resource type="Texture2D" uid="uid://cjcwewoxxspwx" path="res://assets/UI Elements/UI/Banners/Banner_Horizontal.png" id="1_c4rma"]
+[ext_resource type="Script" uid="uid://c7y86i1kw74vq" path="res://addons/touch_screen_joystick/touch_screen_joystick.gd" id="2_ghj5q"]
+[ext_resource type="Texture2D" uid="uid://bbqrlyqgcmtoq" path="res://assets/UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Regular.png" id="3_mg525"]
+[ext_resource type="Texture2D" uid="uid://tjablivjengt" path="res://assets/UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Pressed.png" id="4_kfwc7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bss38"]
+texture = ExtResource("1_c4rma")
+texture_margin_left = 37.0
+texture_margin_top = 22.0
+texture_margin_right = 36.0
+texture_margin_bottom = 49.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+region_rect = Rect2(26.5, 41.5, 137, 135)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mg525"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=2108383441]
+
+[node name="Panel" type="Panel" parent="." unique_id=1458761109]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -236.0
+offset_top = 4.0
+offset_right = -20.0
+offset_bottom = 115.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_bss38")
+
+[node name="Label" type="Label" parent="Panel" unique_id=1079187607]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.5
+offset_top = -11.5
+offset_right = 30.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+text = "Health: "
+
+[node name="TouchScreenJoystick" type="Control" parent="." unique_id=38549965]
+modulate = Color(1, 1, 1, 0.34117648)
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 41.0
+offset_top = -278.0
+offset_right = 269.41602
+offset_bottom = -32.0
+grow_vertical = 0
+size_flags_horizontal = 0
+size_flags_vertical = 4
+script = ExtResource("2_ghj5q")
+base_radius = 150.0
+knob_radius = 60.0
+use_input_actions = true
+metadata/_custom_type_script = "uid://c7y86i1kw74vq"
+
+[node name="Panel2" type="Panel" parent="." unique_id=737116231]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -313.0
+offset_top = -238.0
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_mg525")
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="Panel2" unique_id=1474022858]
+modulate = Color(1, 1, 1, 0.48235294)
+position = Vector2(-96, -132)
+scale = Vector2(2, 2)
+texture_normal = ExtResource("3_mg525")
+texture_pressed = ExtResource("4_kfwc7")
+action = "ui_select"

@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://cq8s4liedmk7s"]
+
+[ext_resource type="Texture2D" uid="uid://cn8o8t4pubbuj" path="res://assets/Units/Red Units/Warrior/Warrior_Attack1.png" id="1_g1dw6"]
+[ext_resource type="Texture2D" uid="uid://b7csofpqeoa21" path="res://assets/Units/Red Units/Warrior/Warrior_Idle.png" id="1_oul6g"]
+[ext_resource type="Texture2D" uid="uid://ci7qqe4kcb4re" path="res://assets/Units/Red Units/Warrior/Warrior_Run.png" id="2_rkbax"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sy5k4"]
+radius = 15.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32hag"]
+atlas = ExtResource("1_g1dw6")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqiix"]
+atlas = ExtResource("1_g1dw6")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7oew"]
+atlas = ExtResource("1_g1dw6")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c35mf"]
+atlas = ExtResource("1_g1dw6")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkbax"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g1dw6"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yw30f"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qjkh3"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6k8r"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_boad6"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rgyib"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hg6s5"]
+atlas = ExtResource("1_oul6g")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8t03j"]
+atlas = ExtResource("2_rkbax")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ieo8"]
+atlas = ExtResource("2_rkbax")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebec5"]
+atlas = ExtResource("2_rkbax")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yllr7"]
+atlas = ExtResource("2_rkbax")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kb6p2"]
+atlas = ExtResource("2_rkbax")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wodsf"]
+atlas = ExtResource("2_rkbax")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8t03j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32hag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tqiix")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7oew")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c35mf")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkbax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g1dw6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yw30f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qjkh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6k8r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_boad6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rgyib")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hg6s5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8t03j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ieo8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ebec5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yllr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kb6p2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wodsf")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gmlin"]
+radius = 120.0
+height = 240.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gmlin"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lvxji"]
+bg_color = Color(0.9372549, 0, 0, 1)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gmlin"]
+radius = 36.013885
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=405367821]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1979711049]
+position = Vector2(1, 29)
+shape = SubResource("CapsuleShape2D_sy5k4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1331003163]
+sprite_frames = SubResource("SpriteFrames_8t03j")
+animation = &"attack"
+autoplay = "idle"
+frame = 2
+frame_progress = 0.6547558
+
+[node name="Area2D" type="Area2D" parent="." unique_id=565019776]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=526189557]
+position = Vector2(0, -1)
+shape = SubResource("CapsuleShape2D_gmlin")
+debug_color = Color(0.20392157, 0.5529412, 0.87058824, 0.05490196)
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=682913217]
+offset_left = -56.0
+offset_top = 40.0
+offset_right = 55.0
+offset_bottom = 67.0
+theme_override_styles/background = SubResource("StyleBoxFlat_gmlin")
+theme_override_styles/fill = SubResource("StyleBoxFlat_lvxji")
+value = 60.0
+show_percentage = false
+
+[node name="HitBoxArea" type="Area2D" parent="." unique_id=854061808]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBoxArea" unique_id=905632834]
+shape = SubResource("CircleShape2D_gmlin")
+debug_color = Color(0.99607843, 0, 0.1764706, 0.078431375)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=168470115]

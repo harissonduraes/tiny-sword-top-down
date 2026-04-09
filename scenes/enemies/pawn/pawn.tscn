@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://c4kvc8yv8wrp0"]
+
+[ext_resource type="Script" uid="uid://brgijd0xbqjd3" path="res://scenes/enemies/pawn/pawn.gd" id="1_alxtb"]
+[ext_resource type="Texture2D" uid="uid://4luexy5mpbxb" path="res://assets/Units/Red Units/Pawn/Pawn_Run Knife.png" id="1_bab8k"]
+[ext_resource type="PackedScene" uid="uid://x1obb7n3iufi" path="res://skull.tscn" id="2_wbwks"]
+[ext_resource type="PackedScene" uid="uid://bpdghru2vknhy" path="res://damage_digit.tscn" id="3_182vh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e2u21"]
+atlas = ExtResource("1_bab8k")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bss38"]
+atlas = ExtResource("1_bab8k")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tda05"]
+atlas = ExtResource("1_bab8k")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qn3nj"]
+atlas = ExtResource("1_bab8k")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6pdb"]
+atlas = ExtResource("1_bab8k")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r657h"]
+atlas = ExtResource("1_bab8k")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f0urt"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e2u21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bss38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tda05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qn3nj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l6pdb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r657h")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jfkdj"]
+radius = 18.0
+height = 42.0
+
+[node name="Pawn" type="CharacterBody2D" unique_id=927730476]
+script = ExtResource("1_alxtb")
+dead = ExtResource("2_wbwks")
+damage_digit = ExtResource("3_182vh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=200708230]
+sprite_frames = SubResource("SpriteFrames_f0urt")
+animation = &"run"
+autoplay = "run"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=718788627]
+position = Vector2(1, 17)
+shape = SubResource("CapsuleShape2D_jfkdj")
